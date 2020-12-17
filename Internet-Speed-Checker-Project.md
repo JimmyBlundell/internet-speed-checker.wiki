@@ -3,7 +3,7 @@
 
 ## Description:
 
-Everyone is using internet now a days and it is becoming common in our day-to-day life. As the use of internet is increasing people wants to know that what bandwidth they have. Currently usage of internet on smartphones is also common. As we have advancement in the form of 3G and 4G cellular networks people wants to use internet on their smartphones instead of using a dialup modem. There is also a key feature that in 3G and 4G networks there are many bandwidth and latency issues resolved. Meanwhile they want to know what the internet speed is they are getting currently. Also, they want to know the details about the daily internet usage with a battery optimization of smartphone. Our app is helping them to get this information.
+Everyone is using the internet nowadays and it is becoming vastly common in our day-to-day life. As the use of the internet is increasing, people want to ensure that they are receiving the connection speeds that they are paying for. Additionally, the usage of the internet with smartphones is becoming nearly universal, especially with advancements in the form of 3G and 4G, and now 5G networks- oftentimes, using a smartphone is faster and easier than one’s home connection. It is imperative that phone users be able to check their speeds to ensure the service they are paying for is not only meeting their needs but also verifying the service has kept the contracted speeds. In addition, as many people still currently do not have unlimited data plans, we wanted to add a feature that showed users their total daily usage across both WiFi networks and cellular data so that they can adjust their usage if needed.
 
 
 ## Objectives:
@@ -13,25 +13,28 @@ Create an App that has the following features:
 1. Current Connection Speed Test
 2. Monthly Internet Usage Details
 3. Speed Test Charts
-4. Battery Optimization while app is running in background
+4. Battery Optimization while the app is running in the background
 5. Admob Integration for Google Ads
+6. SQLite integration for local storage to display monthly usage details and test results
+7. Dynamically rendered graphs showing the output of upload and download speeds both during the test and over time if multiple tests are run.
 
-## Approaches/ methods: 
+## Approaches/methods: 
 
-We started in small steps firstly create the UI of the app and then other team mates who was working on getting the connection speed did his part and after completing that we connect that to UI. Then the connections to SQLite and Firebase were made to store the information. Once we are done with this then we created the Google Ads for the app.
-
+Our primary methods first revolved around creating the UI. This was handled with input from all teammates as we discussed how our application should look, drew up mock-ups, then implemented the UI. In conjunction, we worked on the backend functionalities such as actually getting the connection speeds, as well as setting up SQLite within our application so that we could store the history of tests and data usage. As we would mark complete these tasks, we would then work on integrating them within the UI itself primarily using Adapters (essentially a bridge between the data itself and the UI components) as well as making calls to the database when displaying items in lists (such as test history and data usage). 
 
 ## Workflow: 
 
-We started the learning that we needed for the app and then did the code in small parts and cross match if we are getting the same output which we want. Once we are done with all the parts of the project then combine them those who were built seperately. 
+We did our best to split up the tasks into small chunks that everyone could manage. Of course, there was plenty of discussion across the team whenever an individual needed help implementing certain features. We held weekly/bi-weekly meetings, depending on everyone's schedules, to stay up to date with progress and add any new tasks we deemed necessary. Additionally, there was plenty of chatting on our Discord channel through the week for times we could not meet or for quick questions. Per the standard, when tasks were complete, we would merge code and resolve any conflicts that arose. 
 
+## Learning outcomes from the lesson
 
-## Learnings from the lesson
-
-The project itself gave us a new experience now we are able to develop good looking apps with Java and integrate them to Online databases like we did this project with Firebase.
+This project gave us an excellent insight into how to develop user-friendly apps that are fully-connected from front-end to back-end (SQLite in our case) and have UI features that are rich and easy to navigate. We kept everything looking as clean as possible and also got to learn how to get graphs dynamically rendered on the page in real-time based on data we were gathering. Through discussions with our professor, we learned further how we could add on to the app to make it even more useful to users, such as providing a summary of data usage and test statistics for each month, rather than strictly listing all the data out in a list. While we feel we made a sufficient application, the learning lessons were great and we have an excellent idea of how to move forward and improve this project such that we could showcase it to employers.
 
 
 ## Issues with the lesson
 
-There were few issues with the project at first we were unable to calculate the speed of current connection to the internet but luckily we got a logic of sending packets and retrieving them to calculate the internet speed and it works fine.
+Our primary issues in the beginning largely revolved around getting the speed tests to actually work. Eventually, we were able to gather the logic to send and receive packets to a particular host and use that for calculation, which worked wonderfully. There, of course, were friendly design disagreements towards the beginning stages as well. However, this helped us in seeing potential solutions from different angles, and I believe in the end we did a great job of rounding together and settling on design and architecture decisions thanks to everyone's input.
+
+## Screenshots:
+
 
