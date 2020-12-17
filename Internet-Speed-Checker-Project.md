@@ -45,4 +45,11 @@ Next up, the navigation bar which allows the user to access different features o
 This page is the initial page for running the speed check. When the user clicks to run a test, you see the following: <br>
 ![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/speed-test-running.png)<br>
 This was after a test was already run, but you see the graph views filled out above with upload and download speeds, as well as graphs that correspond to how their speed differed over the time of the test.<br><br>
-We give users a few ways to 
+We give users a few ways to to visualize their internet speeds. In addition to the graph shown in the previous image, we have another graph that shows internet upload and donwload speeds for tests ran over the last 5 minutes:<br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/speed-test-graph.png)<br>
+The green spikes you see are the speeds detected for two respective tests.<br><br>
+Next, we give users the option to see a history of their tests ran and what the results were. With this, I only have ran 3 tests on the emulator so only 3 results show up, but it will store data for the entire history:<br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/test-history.png)<br>
+(For what it's worth, the UI does not cut the date off when using an actual Android device. It only seemed to happen in the emulator).<br><br>
+And lastly, the video going over a demo of our application with a bit of insight into the code:<br>
+[Internet Speed Checker Demo](https://youtu.be/IgCobPPk_x8)
