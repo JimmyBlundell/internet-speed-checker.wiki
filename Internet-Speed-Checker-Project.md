@@ -36,5 +36,4 @@ This project gave us an excellent insight into how to develop user-friendly apps
 Our primary issues in the beginning largely revolved around getting the speed tests to actually work. Eventually, we were able to gather the logic to send and receive packets to a particular host and use that for calculation, which worked wonderfully. There, of course, were friendly design disagreements towards the beginning stages as well. However, this helped us in seeing potential solutions from different angles, and I believe in the end we did a great job of rounding together and settling on design and architecture decisions thanks to everyone's input.
 
 ## Screenshots:
-
-
+Now for some screenshots of our application!<br>
