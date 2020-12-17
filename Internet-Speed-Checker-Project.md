@@ -37,3 +37,12 @@ Our primary issues in the beginning largely revolved around getting the speed te
 
 ## Screenshots:
 Now for some screenshots of our application!<br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/home-screen.png)<br>
+Here we say the main screen of our application. This gives the user a history of all their data usage over the past 30 days, both between cellular and WiFi data. If users do not have unlimited data, they could use this feature to track how much data they use over cellular networks and either adjust accordingly or switch plans.<br><br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/nav-bar.png)<br>
+Next up, the navigation bar which allows the user to access different features of the app.<br><br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/speed-test.png)<br>
+This page is the initial page for running the speed check. When the user clicks to run a test, you see the following: <br>
+![](https://github.com/JimmyBlundell/internet-speed-checker/blob/master/speed-test-project-code/documentation/speed-test-running.png)<br>
+This was after a test was already run, but you see the graph views filled out above with upload and download speeds, as well as graphs that correspond to how their speed differed over the time of the test.<br><br>
+We give users a few ways to 
